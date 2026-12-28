@@ -67,7 +67,7 @@ Want to learn more about mobile ions in perovskite solar cells and how they caus
 <iframe width="560" height="315" src="https://www.youtube.com/embed/chaqbmi-FIg?si=YWbczbT2Wt7HP3z5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 My research pitch at the Falling Walls Science Summit 2026:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/NgMMwhD_PqE?si=xXC5QfJ6mrCseGHz?start=7000&end=7200"  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/NgMMwhD_PqE?si=xXC5QfJ6mrCseGHz?start=7508&end=7696"  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Upcoming Talks
 <span style="font-size: 80%;">
