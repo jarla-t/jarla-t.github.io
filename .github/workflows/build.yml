@@ -69,7 +69,7 @@ jobs:
           bundler-cache: true
 
       - name: Install dependencies
-        run: bundle install    bundler-cache: false
+        run: bundle install    
 
       - name: Build site with Jekyll
         run: bundle exec jekyll build
