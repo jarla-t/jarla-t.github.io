@@ -66,10 +66,17 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.2"
-          bundler-cache: true
-
+#         bundler-cache: true
+#
+#      - name: Install dependencies
+#        run: bundle install    bundler-cache: false
+          bundler-cache: false
       - name: Install dependencies
-        run: bundle install
+        run: |
+          bundle config set path vendor/bundle
+          bundle install
+        env:
+          CFLAGS: "-include stdbool.h"
 
       - name: Build site with Jekyll
         run: bundle exec jekyll build
